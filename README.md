@@ -1,0 +1,2 @@
+# Git-Activity-Bash
+
